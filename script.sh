@@ -1,5 +1,3 @@
-echo "========================================"
-=======
 echo "===== USER ACCOUNT REPORT ====="
 echo "Username: $(whoami)"
 echo "User ID: $(id -u)"
