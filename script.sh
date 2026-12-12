@@ -1,20 +1,10 @@
-#!/bin/bash
-
-echo "========== SYSTEM INFORMATION =========="
-
-echo "Hostname: $(hostname)"
-echo "Current User: $(whoami)"
-echo "Date: $(date)"
-echo "Uptime: $(uptime)"
-echo "IP Address: $(hostname -I)"
-echo "Kernel Version: $(uname -r)"
-echo "OS Information: $(. /etc/os-release && echo "$PRETTY_NAME")"
-echo "CPU Cores: $(nproc)"
-echo "Memory Usage:"
-free -h
-echo "Disk Usage:"
-df -h /
-echo "Logged-in Users:"
-who
-
 echo "========================================"
+=======
+echo "===== USER ACCOUNT REPORT ====="
+echo "Username: $(whoami)"
+echo "User ID: $(id -u)"
+echo "Groups: $(groups)"
+echo "Home Directory: $HOME"
+echo "Default Shell: $SHELL"
+echo "Current Directory: $(pwd)"
+echo "==============================="
