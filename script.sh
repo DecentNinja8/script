@@ -1,8 +1,18 @@
-echo "===== USER ACCOUNT REPORT ====="
-echo "Username: $(whoami)"
-echo "User ID: $(id -u)"
-echo "Groups: $(groups)"
-echo "Home Directory: $HOME"
-echo "Default Shell: $SHELL"
-echo "Current Directory: $(pwd)"
-echo "==============================="
+
+#!/bin/bash
+
+echo "========== ALL USERS =========="
+cut -d: -f1 /etc/passwd
+
+echo ""
+echo "========== ALL GROUPS =========="
+cut -d: -f1 /etc/group
+
+echo ""
+echo "========== CURRENT USER =========="
+whoami
+
+echo ""
+echo "========== CURRENT USER GROUPS =========="
+groups
+
