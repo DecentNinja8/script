@@ -1,18 +1,18 @@
 
 #!/bin/bash
 
-echo "========== ALL USERS =========="
-cut -d: -f1 /etc/passwd
+echo "========== CPU INFORMATION =========="
+lscpu | grep -E "Model name|CPU\(s\)"
 
 echo ""
-echo "========== ALL GROUPS =========="
-cut -d: -f1 /etc/group
+echo "========== CPU USAGE =========="
+top -bn1 | grep "%Cpu"
 
 echo ""
-echo "========== CURRENT USER =========="
-whoami
+echo "========== MEMORY USAGE =========="
+free -h
 
 echo ""
-echo "========== CURRENT USER GROUPS =========="
-groups
+echo "========== DISK SPACE =========="
+df -h
 
